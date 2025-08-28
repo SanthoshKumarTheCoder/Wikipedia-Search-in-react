@@ -1,0 +1,114 @@
+*{
+  font-family: "Poiret One", sans-serif;
+  font-style: normal;
+  background-color: rgb(36, 36, 36);
+  color: aliceblue;
+      background-repeat: no-repeat;
+    background-size: cover;
+}
+.search{
+display: grid;
+}
+.home-1{
+   margin-top: 50px;
+  display: grid;
+  justify-content: center;
+}
+.title{
+  
+margin-top: 5%;
+margin-left: 0%;
+cursor: pointer;
+}
+li{
+  width: 300px;
+  height: 30px;
+  margin-bottom: 20px;
+  margin-top: 10%;
+  font-weight: bolder;
+padding-top: 0px;
+padding-left: 4%;
+padding-bottom: 5%;
+ font-family: "Libertinus Serif Display", system-ui;
+  font-weight: 500;
+  font-style: normal;
+}
+li:hover{
+  color: blue;
+}
+.title-1{
+  display: flex;
+}
+input{
+  width: 300px;
+  height: 30px;
+  padding: 5px;
+  padding-left: 2%;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 1px 2px 0px;
+  margin-bottom: 20px;
+  font-size: 15px;
+   font-weight: 300;
+  color: rgb(249, 249, 252);
+   font-family: "Roboto", sans-serif;
+}
+input::placeholder{
+  color: aliceblue;
+  font-size: 15px;
+  padding-left: 2%;
+}
+.paragraph{
+  font-weight: bolder;
+  color: rgb(249, 249, 252);
+   font-family: "Roboto", sans-serif;
+ 
+}
+.home-2{
+  margin-top: 50px;
+  text-align: center;
+  /* display: flex; */
+  /* justify-content: center; */
+  /* align-content: center; */
+  /* text-align: center; */
+  /* width: 10px; */
+}
+.image{
+  width: 250px;
+
+}
+.para-1{
+  padding-left: 10%;
+  padding-right: 10%;
+  padding-top: 2%;
+   font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+}
+.button-2{
+  /* display: flex;
+  flex-direction: column;
+  gap: 20px; */
+}
+.r{
+  text-decoration: none;
+  margin-top: 10%;
+  width: 190px;
+  background-color: aliceblue;
+  color: black;
+  height: 30px;
+  padding-top: 6px;
+  padding-right: 10px;
+  padding-left: 10px;
+  padding-bottom: 10px;
+  border-radius:2%;
+  box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.r:hover{
+  color: blue;
+  cursor: pointer;
+  font-weight: 900;
+}
+@media screen and (max-width:463px) {
+  .image{
+  width: 200px;
+
+}
+}
